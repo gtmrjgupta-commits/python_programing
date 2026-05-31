@@ -1,0 +1,10 @@
+text = "hello world welcometo python"
+print('.'.join(text))
+print()
+print(text.split())
+print()
+print(text.upper())
+print()
+print(text.isupper())
+print()
+print(text.partition("o"))
